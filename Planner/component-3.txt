@@ -1,5 +1,0 @@
-
-## Roadmap
-
-- **Phase 2** — Outreach CRM, report tracker, agribusiness module, car module.
-- **Phase 3** — Hobby trackers, habit tracker, AI assistant panel.
