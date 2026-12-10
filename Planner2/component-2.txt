@@ -1,0 +1,24 @@
+
+## Deploy to Cloudflare
+
+The app is fully static — no server, no database. There are two supported paths.
+
+### Option A — Cloudflare Pages (recommended)
+
+1. Push this repo to GitHub/GitLab.
+2. In the Cloudflare dashboard: **Workers & Pages → Create → Pages →
+   Connect to Git**.
+3. Pick the repo and set **exactly** these build settings:
+   - **Framework preset:** None
+   - **Build command:** `npm run build`
+   - **Build output directory:** `dist`
+4. Deploy. Every push to the main branch redeploys automatically.
+
+> Important: the build command must be `npm run build`. If it is left blank or
+> set to `npx wrangler deploy`, Cloudflare will try to deploy before `dist/`
+> exists and fail with "Could not detect a directory containing static files".
+
+### Option B — Wrangler (Workers static assets)
+
+The repo ships a `wrangler.toml` with an `[assets]` block pointing at `./dist`.
+Build first, then deploy:

@@ -1,0 +1,2 @@
+
+To publish as a Pages project instead:

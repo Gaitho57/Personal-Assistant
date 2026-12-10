@@ -1,0 +1,17 @@
+
+## Install as an app (PWA)
+
+Once deployed, open the URL on your phone or laptop and choose
+**Add to Home Screen** / **Install**. It launches standalone and works offline.
+
+## Data & export
+
+- **Settings → Export JSON** — full backup of all state.
+- **Settings → Export CSV** — tasks, focus sessions and daily logs.
+- **Settings → Import JSON** — restore a backup.
+- **Settings → Reset all data** — clears everything.
+
+## Tech
+
+React 19 + TypeScript + Vite + Tailwind CSS, shadcn/ui components, Recharts.
+No backend. Service worker caches the app shell for offline use.
